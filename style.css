@@ -1,0 +1,400 @@
+/* =========================
+   CSS VARIABLES (Modern Theme)
+========================= */
+
+:root {
+    --primary: #4facfe;
+    --secondary: #00f2fe;
+    --dark: #1f2937;
+    --light: #f5f7fa;
+    --text: #374151;
+    --card-bg: #ffffff;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Decorative line */
+
+header::after {
+    content: "";
+    width: 120px;
+    height: 4px;
+    background: white;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* =========================
+   NAVBAR (Professional Look)
+========================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(31, 41, 55, 0.95);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 18px;
+    font-size: 14px;
+
+    position: relative;
+
+    transition: 0.3s;
+}
+
+/* Hover underline animation */
+
+nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: var(--secondary);
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: var(--secondary);
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* =========================
+   SECTION CARDS
+========================= */
+
+section {
+    background: var(--card-bg);
+
+    margin-bottom: 30px;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+
+    transition: 0.3s;
+}
+
+/* Card Hover Effect */
+
+section:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h2 {
+    font-size: 26px;
+
+    color: var(--primary);
+
+    margin-bottom: 12px;
+
+    position: relative;
+}
+
+/* Section underline */
+
+h2::after {
+    content: "";
+
+    width: 50px;
+    height: 3px;
+
+    background: var(--secondary);
+
+    display: block;
+
+    margin-top: 6px;
+
+    border-radius: 2px;
+}
+
+h3 {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+p {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+/* =========================
+   CODE BLOCKS
+========================= */
+
+pre {
+    background: #0f172a;
+
+    color: #38bdf8;
+
+    padding: 18px;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+    margin-top: 12px;
+
+    font-size: 14px;
+
+    border-left: 5px solid var(--secondary);
+}
+
+/* =========================
+   LISTS
+========================= */
+
+ul {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* =========================
+   BADGES (Professional Tags)
+========================= */
+
+.badge {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color: white;
+
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    margin-left: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background: var(--dark);
+
+    color: white;
+
+    margin-top: 40px;
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+section {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+/* =========================
+   EXTRA PROFESSIONAL TOUCH
+========================= */
+
+/* Scrollbar Styling */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary);
+}
+/* HERO DESCRIPTION */
+
+.hero-desc {
+    max-width: 700px;
+    margin: auto;
+    font-size: 15px;
+    margin-top: 10px;
+    opacity: 0.95;
+}
+
+/* ICON SPACING */
+
+nav i {
+    margin-right: 6px;
+}
+
+/* SECTION NUMBER STYLE */
+
+h2 span.badge {
+    margin-left: 10px;
+}
+
+/* SECTION BORDER ACCENT */
+
+section {
+    border-left: 5px solid var(--primary);
+}
+
+/* HOVER GLOW */
+
+section:hover {
+    border-left: 5px solid var(--secondary);
+}
+
+/* ACTIVE NAV LINK */
+
+nav a.active {
+    color: var(--secondary);
+}
+
+/* CODE FONT */
+
+pre {
+    font-family: 'Courier New', monospace;
+}
